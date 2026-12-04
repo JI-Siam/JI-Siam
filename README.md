@@ -31,12 +31,14 @@ CSE undergraduate at American International University-Bangladesh (AIUB). I buil
 
 | Area | Technologies |
 |---|---|
-| **Languages** | Python, JavaScript, TypeScript, C++, C#, SQL |
-| **Web and Backend** | React, Next.js, Node.js, NestJS, Express.js, ASP.NET Core, REST APIs, JWT, RBAC |
-| **Databases** | PostgreSQL, MySQL, SQL Server, Supabase, MongoDB, Firebase |
-| **AI and ML** | Machine Learning, Deep Learning, NLP, Computer Vision, LLMs, RAG, Scikit-learn, Pandas, NumPy |
-| **Testing and QA** | SDLC, STLC, Test Case Design, Manual and Regression Testing, Selenium, API Testing, Postman |
-| **Tools** | Git, GitHub, VS Code |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,cs&perline=10" height="44" alt="" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&perline=10" height="44" alt="" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet&perline=10" height="44" alt="" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase&perline=10" height="44" alt="" /> |
+| **AI and ML** | <img src="https://skillicons.dev/icons?i=sklearn,pandas,numpy&perline=10" height="44" alt="" /> |
+| **Testing and Tools** | <img src="https://skillicons.dev/icons?i=selenium,postman,git,github,vscode&perline=10" height="44" alt="" /> |
+
+**Also:** SQL, SQL Server, REST APIs, JWT, RBAC, NLP, Computer Vision, LLMs, RAG, SDLC, STLC, test case design, manual and regression testing, API testing
 
 <br/>
 
